@@ -86,7 +86,12 @@ Protected endpoints require the following HTTP header:
 
 3. Configure your MySQL database and application properties.
 
-4. Configure your JWT secret as an environment variable.
+4. Configure the required environment variables:
+
+   - `SPRING_DATASOURCE_URL`
+   - `SPRING_DATASOURCE_USERNAME`
+   - `SPRING_DATASOURCE_PASSWORD`
+   - `JWT_SECRET`
 
 5. Run the application.
 
@@ -106,7 +111,7 @@ The backend will run at:
 
 ## API Documentation
 
-Swagger UI is available at:
+Swagger UI is available locally at:
 
 `http://localhost:8080/swagger-ui/index.html`
 
@@ -120,8 +125,14 @@ Run the test suite using Maven:
 
 The project includes unit tests and integration tests covering URL creation, validation, authentication, security, click tracking, and user-specific access.
 
+## Deployment
+
+LinkFlow is deployed using Railway.
+
+The deployed application uses Railway-hosted MySQL for database persistence and environment variables for configuration and secret management.
+
 ## Project Status
 
-Backend development, authentication, URL management, analytics, security, automated tests, and API documentation are implemented.
+LinkFlow is deployed and functional. The project includes URL shortening, redirection, authentication, URL expiration, click analytics, user-specific URL management, security, automated testing, and API documentation.
 
-Further work includes deployment and project documentation improvements.
+The application has been deployed to Railway, and its core API functionalities have been tested through Swagger UI.
